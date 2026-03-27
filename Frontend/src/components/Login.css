@@ -1,0 +1,72 @@
+/* 🔹 Main Container */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1542314831-068cd1dbfeeb");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: "Poppins", sans-serif;
+}
+ 
+/* 🔹 Login Form */
+.login-form {
+  background: #ffffff; /* White box */
+  padding: 40px;
+  border-radius: 0; /* Square corners */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  width: 340px;
+  text-align: center;
+}
+ 
+/* 🔹 Form Heading */
+.login-form h2 {
+  color: #222;
+  margin-bottom: 25px;
+  font-size: 24px;
+  font-weight: 700;
+}
+ 
+/* 🔹 Input Fields */
+.login-form input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 15px;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+}
+ 
+.login-form input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.4);
+}
+ 
+/* 🔹 Login Button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+ 
+.login-btn:hover {
+  background-color: #0f5ed7;
+}
+ 
+/* 🔹 Error Message */
+.login-form p {
+  color: red;
+  margin-top: 10px;
+  font-size: 14px;
+}
